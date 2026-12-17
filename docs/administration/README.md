@@ -6,5 +6,9 @@ Chaque fiche porte une juridiction et un profil précis. Les exigences ne se gé
 
 - [France (FR)](FR.md) — titres d’identité, visas, entrée/séjour, mariage, divorce, départ et asile.
 - [Données structurées France](../../data/administration/FR.json)
+- [Royaume-Uni (GB)](GB.md) — passeport, identité, visa/ETA, eVisa, mariage/divorce en Angleterre et au pays de Galles, asile et départ.
+- [Données structurées Royaume-Uni](../../data/administration/GB.json)
+- [États-Unis (US)](US.md) — passeport, REAL ID, index de visa d’immigrant, résidence permanente, aiguillage vers les autorités locales, asile et départ.
+- [Données structurées États-Unis](../../data/administration/US.json)
 
 Les pages officielles sont citées avec leur date de vérification éditoriale lorsqu’elle est affichée et la date à laquelle le lien a été contrôlé. Les démarches peuvent changer : confirmer les exigences auprès de l’autorité compétente juste avant de déposer un dossier. Cette documentation est informative, non exhaustive et ne constitue pas un conseil juridique individuel.

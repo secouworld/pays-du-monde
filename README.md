@@ -9,10 +9,11 @@ Ressources documentaires de référence sur les pays : drapeaux, devises, capita
 
 ## Administration par pays
 
-Des fiches initiales pour la France et le Royaume-Uni répertorient des sources officielles sur les passeports, cartes d’identité, visas/ETA, entrée et séjour, mariage, divorce, départ et demande d’asile. Elles distinguent les profils et juridictions, résument uniquement les pièces ou conditions documentées et signalent les lacunes.
+Des fiches initiales pour la France, le Royaume-Uni et les États-Unis répertorient des sources officielles sur les passeports, pièces d’identité, visas/entrée et séjour, mariage, divorce, départ et demande d’asile. Elles distinguent les profils et juridictions, résument uniquement les pièces ou conditions documentées et signalent les lacunes.
 
 - France : [`docs/administration/FR.md`](docs/administration/FR.md) · [`data/administration/FR.json`](data/administration/FR.json)
 - Royaume-Uni : [`docs/administration/GB.md`](docs/administration/GB.md) · [`data/administration/GB.json`](data/administration/GB.json)
+- États-Unis : [`docs/administration/US.md`](docs/administration/US.md) · [`data/administration/US.json`](data/administration/US.json)
 
 Ces fiches sont un point de départ, pas une couverture mondiale ni une garantie d’exhaustivité. Les règles dépendent notamment de la nationalité, de l’âge, du statut, du motif, du lieu de dépôt et de la situation familiale. Vérifier toujours la page officielle liée avant d’agir. Ce contenu documentaire ne constitue pas un conseil juridique individuel.
 
@@ -26,9 +27,10 @@ Ces fiches sont un point de départ, pas une couverture mondiale ni une garantie
 
 - La fiche France cite Service-Public, France-Visas, l’Ofpra et le ministère français des Affaires étrangères.
 - La fiche Royaume-Uni cite GOV.UK et legislation.gov.uk; mariage et divorce sont explicitement limités à l’Angleterre et au pays de Galles lorsque la source l’indique.
+- La fiche États-Unis cite USA.gov, TSA et USCIS; les procédures locales de mariage, divorce et identité restent à vérifier auprès de chaque État ou territoire.
 - Projet de référence cité dans la version initiale : [RestCountries](https://github.com/restcountries/RestCountries); vérifier sa licence et son état avant toute intégration.
 - Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
 
 ## Statut et licence
 
-Fiches documentaires initiales France et Royaume-Uni en place; les autres pays et procédures restent à documenter. MIT License — voir `LICENSE`.
+Fiches documentaires initiales pour trois juridictions en place; les autres pays et procédures restent à documenter. MIT License — voir `LICENSE`.

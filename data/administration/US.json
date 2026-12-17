@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "country": "États-Unis",
+  "countryCode": "US",
+  "jurisdiction": "États-Unis; les pièces d’identité, mariages et divorces dépendent notamment des États, du District de Columbia et des territoires.",
+  "checkedOn": "2026-12-17",
+  "coverage": "Partielle; synthèse initiale de pages fédérales officielles. Les voies de visa temporaire, les formulaires locaux et de nombreux profils ne sont pas détaillés.",
+  "disclaimer": "Information documentaire, non exhaustive et non constitutive d’un conseil juridique individuel. Vérifier les règles, frais, pièces et autorités compétentes juste avant chaque demande.",
+  "procedures": [
+    {
+      "id": "us-passport-overview",
+      "category": "passport",
+      "title": "Passeport des États-Unis — orientation officielle",
+      "audience": "Citoyen américain demandant, renouvelant ou remplaçant un passeport.",
+      "conditions": [
+        "Le portail distingue la première demande adulte, le renouvellement, les demandes pour mineurs et les passeports perdus ou volés.",
+        "La procédure dépend de l’âge, du lieu de demande et de l’historique du passeport."
+      ],
+      "documents": [
+        "La liste de pièces dépend du parcours; ouvrir la page officielle correspondant au profil avant de constituer le dossier.",
+        "Cette fiche ne reproduit pas de liste universelle et ne renseigne pas les frais ni délais."
+      ],
+      "branches": [
+        "Demande à l’étranger, urgence, correction et demande pour enfant ont des parcours distincts.",
+        "La page liée est un index de services; vérifier les exigences dans le formulaire et les instructions de la demande."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "U.S. passports",
+          "organization": "USA.gov",
+          "url": "https://www.usa.gov/passport",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "us-state-id-real-id",
+      "category": "identity_card",
+      "title": "Pièce d’identité et REAL ID pour le contrôle TSA",
+      "audience": "Personne adulte passant un contrôle de sécurité TSA pour un vol intérieur ou recherchant une pièce d’identité acceptable.",
+      "conditions": [
+        "La TSA indique que les voyageurs adultes doivent présenter une pièce valide figurant sur sa liste officielle.",
+        "Les permis ou cartes d’identité REAL ID sont délivrés par les États; la conformité et la demande se vérifient auprès du service automobile de l’État concerné.",
+        "REAL ID est une norme fédérale applicable à certaines pièces étatiques, pas un parcours fédéral unique de demande de carte."
+      ],
+      "documents": [
+        "Les pièces acceptées comprennent notamment les permis/cartes REAL ID conformes et d’autres documents indiqués par la TSA.",
+        "La TSA précise que sa liste peut changer; vérifier la page officielle avant le déplacement."
+      ],
+      "branches": [
+        "Les règles de délivrance et pièces à fournir relèvent des autorités de l’État ou du territoire.",
+        "Cette fiche porte sur les contrôles TSA et ne décrit pas l’ensemble des usages d’identité dans chaque juridiction."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Acceptable Identification at the TSA Checkpoint",
+          "organization": "Transportation Security Administration (TSA)",
+          "url": "https://www.tsa.gov/travel/security-screening/identification",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "title": "REAL ID",
+          "organization": "Transportation Security Administration (TSA)",
+          "url": "https://www.tsa.gov/realid",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "us-immigrant-visa-index",
+      "category": "visa_entry",
+      "title": "Visa d’immigrant — index fédéral d’information",
+      "audience": "Personne recherchant les voies officielles d’un visa d’immigrant pour les États-Unis.",
+      "conditions": [
+        "USA.gov présente des voies d’immigration familiale, professionnelle, de fiancé(e) et le programme Diversity Visa.",
+        "L’éligibilité, les démarches et les pièces dépendent de la catégorie et du dossier."
+      ],
+      "documents": [
+        "Utiliser le parcours officiel propre à la catégorie; cette fiche ne fournit pas de liste générale de pièces.",
+        "Les visas temporaires de visite, d’études ou de travail ne sont pas couverts par ce résumé."
+      ],
+      "branches": [
+        "Le portail lié concerne les visas d’immigrant; ne pas le traiter comme un vérificateur de visa touristique ou de transit.",
+        "Les règles d’admission et les procédures consulaires doivent être confirmées sur les pages officielles du parcours choisi."
+      ],
+      "status": "limited_scope",
+      "sources": [
+        {
+          "title": "Apply for an immigrant visa",
+          "organization": "USA.gov",
+          "url": "https://www.usa.gov/visas",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "us-permanent-residence",
+      "category": "residence",
+      "title": "Résidence permanente — Green Card",
+      "audience": "Personne souhaitant demander ou comprendre une carte de résident permanent des États-Unis.",
+      "conditions": [
+        "USCIS indique que les étapes varient selon la situation individuelle et la catégorie d’éligibilité.",
+        "La Green Card permet de vivre et travailler de façon permanente lorsqu’elle est accordée."
+      ],
+      "documents": [
+        "Les pièces et formulaires dépendent de la catégorie; consulter la page de procédure correspondante de l’USCIS.",
+        "Cette fiche ne couvre pas toutes les voies de séjour temporaire, de renouvellement ou de remplacement."
+      ],
+      "branches": [
+        "Les catégories familiales, professionnelles et autres ont des critères et parcours distincts.",
+        "Ne pas déduire une éligibilité personnelle de ce résumé général."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "Green Card",
+          "organization": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/green-card",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "us-marriage-state-procedure",
+      "category": "marriage_documents",
+      "title": "Mariage — démarches relevant de l’État ou du comté",
+      "audience": "Personne souhaitant se marier aux États-Unis.",
+      "conditions": [
+        "Les règles, autorités d’enregistrement et conditions varient selon l’État, le District of Columbia ou le territoire.",
+        "USA.gov fournit un répertoire pour trouver les gouvernements et agences compétentes selon la juridiction."
+      ],
+      "documents": [
+        "Aucune liste fédérale uniforme de pièces n’est établie par le répertoire lié.",
+        "Demander à l’autorité locale les preuves d’identité, justificatifs, frais, délais et règles applicables au profil."
+      ],
+      "branches": [
+        "Âge, résidence, état civil antérieur et autres exigences peuvent dépendre de la juridiction.",
+        "Cette fiche est un aiguillage vers les autorités locales, pas une procédure complète de mariage."
+      ],
+      "status": "local_requirements_not_summarized",
+      "sources": [
+        {
+          "title": "State governments",
+          "organization": "USA.gov",
+          "url": "https://www.usa.gov/state-governments",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "us-divorce-state-procedure",
+      "category": "divorce_documents",
+      "title": "Divorce — démarches relevant de l’État ou du comté",
+      "audience": "Personne recherchant la procédure de divorce applicable aux États-Unis.",
+      "conditions": [
+        "Les règles de divorce, la juridiction compétente et les formulaires sont déterminés au niveau des États et juridictions locales.",
+        "Le répertoire USA.gov permet de trouver les autorités publiques de l’État ou du territoire concerné."
+      ],
+      "documents": [
+        "Aucune liste fédérale uniforme de documents n’est établie par le répertoire lié.",
+        "Vérifier auprès du tribunal ou de l’agence locale les formulaires, pièces, frais et conditions applicables."
+      ],
+      "branches": [
+        "Résidence, enfants, biens et motifs peuvent modifier la procédure selon le droit local.",
+        "Cette fiche ne résume pas les règles d’un État particulier et ne constitue pas un conseil juridique."
+      ],
+      "status": "local_requirements_not_summarized",
+      "sources": [
+        {
+          "title": "State governments",
+          "organization": "USA.gov",
+          "url": "https://www.usa.gov/state-governments",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "us-asylum",
+      "category": "asylum_refuge",
+      "title": "Demande d’asile aux États-Unis — résumé USCIS",
+      "audience": "Personne non citoyenne physiquement présente aux États-Unis et recherchant une protection contre des persécutions.",
+      "conditions": [
+        "La page USCIS mentionne les motifs de race, religion, nationalité, appartenance à un groupe social particulier ou opinion politique.",
+        "La demande Form I-589 est généralement soumise dans l’année suivant l’arrivée, sous réserve des exceptions prévues par les règles applicables.",
+        "Les procédures affirmative et défensive sont distinctes; le dépôt en ligne n’est ouvert qu’à certains demandeurs affirmatifs."
+      ],
+      "documents": [
+        "La demande utilise le Form I-589 et les instructions USCIS correspondantes; les éléments de preuve dépendent du dossier.",
+        "Les personnes relevant d’exceptions ou d’instructions spéciales peuvent devoir déposer par courrier."
+      ],
+      "branches": [
+        "La page consultée affichait des alertes de procédure; vérifier les instructions et décisions les plus récentes avant tout dépôt.",
+        "Cette fiche couvre l’asile traité par l’USCIS et ne décrit pas toutes les voies de refuge à l’étranger ni les procédures judiciaires individuelles."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Asylum",
+          "organization": "U.S. Citizenship and Immigration Services (USCIS)",
+          "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "us-departure-travel",
+      "category": "departure",
+      "title": "Voyage à l’étranger depuis les États-Unis — citoyens américains",
+      "audience": "Citoyen américain préparant un voyage hors des États-Unis.",
+      "conditions": [
+        "Les exigences de passeport et de visa dépendent de la destination et du voyageur.",
+        "USA.gov renvoie vers les conseils de voyage, les visas exigés par les pays de destination et d’autres services officiels."
+      ],
+      "documents": [
+        "Vérifier le document de voyage et les conditions d’entrée du pays de destination auprès de ses autorités officielles."
+      ],
+      "branches": [
+        "Cette source concerne les citoyens américains voyageant à l’étranger; elle ne couvre pas les règles de départ de chaque statut migratoire.",
+        "Cette fiche n’établit pas de procédure générale d’autorisation de sortie et ne prétend pas exclure des règles particulières."
+      ],
+      "status": "limited_scope",
+      "sources": [
+        {
+          "title": "U.S. citizens traveling abroad",
+          "organization": "USA.gov",
+          "url": "https://www.usa.gov/travel-abroad",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

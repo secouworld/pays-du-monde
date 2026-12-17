@@ -3,10 +3,13 @@
 Ressources documentaires de référence sur les pays du monde.
 
 **Catégorie :** Autre  
-**Couverture :** Pays, drapeaux, devises, fuseaux horaires et codes ISO
+**Couverture :** Pays, drapeaux, devises, fuseaux horaires, codes ISO et sources officielles de démarches administratives.
 
-## Pistes prévues
+## Administration par pays
 
-- Fiches de référence et ressources légères
+Une première fiche documentaire couvre la France avec des liens gouvernementaux sur passeport, carte d’identité, visa, entrée/séjour, mariage, divorce, départ et demande d’asile. Les profils et juridictions sont distingués; les exigences inconnues ou variables sont signalées.
 
-Ce dépôt contient un squelette de démarrage. Les pistes ci-dessus ne sont pas des fonctionnalités implémentées.
+- Fiche : [`administration/FR.md`](administration/FR.md)
+- Données structurées : [`../data/administration/FR.json`](../data/administration/FR.json)
+
+La couverture est partielle et ne vaut ni inventaire mondial ni conseil juridique individuel. Vérifier les pages officielles avant toute démarche.

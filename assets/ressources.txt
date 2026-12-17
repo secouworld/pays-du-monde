@@ -1,1 +1,5 @@
-Emplacement prévu pour des ressources à ajouter après vérification des droits et des sources.
+Ressources à ajouter après vérification des droits et des sources.
+
+Administration par pays :
+- Fiche France : ../docs/administration/FR.md
+- Données sourcées : ../data/administration/FR.json

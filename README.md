@@ -1,49 +1,33 @@
 # pays-du-monde
 
-🟩 **Catégorie :** Autre  
-📁 **Secteur :** Nouvelles catégories consolidées — Pays du monde  
-🔗 **Lien :** https://github.com/secouworld/pays-du-monde
+**Catégorie :** Autre
+**Dépôt GitHub :** https://github.com/secouworld/pays-du-monde
 
 ## Description
-Ressources documentaires de référence sur les pays du monde.
 
-## Domaines / Métiers / Consoles concernés
-- Pays
-- drapeaux
-- devises
-- fuseaux horaires et codes ISO
+Ressources documentaires de référence sur les pays : drapeaux, devises, capitales, fuseaux horaires, codes ISO et sources officielles de démarches administratives.
 
-## Fonctionnalités prévues
-- Fiches de référence et ressources légères
+## Administration par pays
 
-## Structure du dépôt
-- `docs/` : documentation associée
-- `src/` : squelette du code principal (Logiciel)
-- `scripts/` : squelette utilitaire (Utilitaires)
-- `assets/` : emplacement de ressources (Autre)
+Une première fiche pour la France répertorie des sources officielles sur les passeports, cartes d’identité, visas, entrée/séjour, mariage, divorce, départ et demande d’asile. Elle distingue les profils et les juridictions, résume les pièces ou conditions documentées et signale les lacunes.
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+- Fiche : [`docs/administration/FR.md`](docs/administration/FR.md)
+- Données structurées : [`data/administration/FR.json`](data/administration/FR.json)
 
-## Classement et suivi
-
-- **Catégorie :** Autre
-- **Secteur :** Nouvelles catégories consolidées — Pays du monde
-- **Lien :** https://github.com/secouworld/pays-du-monde
-- **Description :** Ressources documentaires de référence sur les pays du monde.
-
-## Fonctionnalités prévues
-
-- Fiches de référence et ressources légères
+La fiche France est un point de départ, pas une couverture mondiale ni une garantie d’exhaustivité. Les règles dépendent notamment de la nationalité, de l’âge, du statut, du motif, du lieu de dépôt et de la situation familiale. Vérifier toujours la page officielle liée avant d’agir. Ce contenu documentaire ne constitue pas un conseil juridique individuel.
 
 ## Structure
 
-- `docs/` : documentation du projet
-- `src/` : squelette logiciel prévu, le cas échéant
-- `scripts/` : squelette utilitaire prévu, le cas échéant
-- `assets/` : emplacement de ressources à ajouter, le cas échéant
+- `docs/` : fiches pays et méthodologie
+- `data/` : données structurées sourcées
+- `assets/` : ressources ajoutées après vérification
 
-## Statut
+## Sources et suivi
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
-Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
+- La fiche France cite Service-Public, France-Visas, l’Ofpra et le ministère français des Affaires étrangères.
+- Projet de référence cité dans la version initiale : [RestCountries](https://github.com/restcountries/RestCountries); vérifier sa licence et son état avant toute intégration.
+- Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
+
+## Statut et licence
+
+Fiche documentaire France initiale en place; les autres pays et procédures restent à documenter. MIT License — voir `LICENSE`.

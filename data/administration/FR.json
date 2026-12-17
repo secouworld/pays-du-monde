@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "country": "France",
+  "countryCode": "FR",
+  "jurisdiction": "France; la portée territoriale et les procédures consulaires varient selon la fiche.",
+  "checkedOn": "2026-12-17",
+  "coverage": "Partielle; premier relevé de sources officielles pour des profils déterminés.",
+  "disclaimer": "Information documentaire, non exhaustive et non constitutive d’un conseil juridique individuel. Vérifier les règles et pièces auprès de l’autorité compétente avant chaque demande.",
+  "procedures": [
+    {
+      "id": "fr-passport-adult-first",
+      "category": "passport",
+      "title": "Passeport, première demande d’un majeur français en France",
+      "audience": "Personne majeure de nationalité française déposant sa première demande en France.",
+      "conditions": ["Dépôt en personne dans une mairie équipée; rendez-vous selon la mairie.", "Présence requise pour la prise d’empreintes; pré-demande facultative."],
+      "documents": ["Photo d’identité de moins de 6 mois.", "Justificatif de domicile de moins d’un an.", "Carte d’identité valide ou expirée depuis moins de 5 ans si disponible.", "Si aucun titre valide ou titre plus ancien: acte de naissance de moins de 3 mois si l’état civil n’est pas dématérialisé; preuve de nationalité si elle ne ressort pas de l’acte.", "Numéro ou QR code de pré-demande si elle a été faite; sinon formulaire au guichet.", "Timbre fiscal de 86 €; la fiche indique 43 € en Guyane."],
+      "branches": ["Mineur, renouvellement, perte/vol, urgence et demande à l’étranger non détaillés dans cette entrée."],
+      "status": "summary_partial",
+      "sources": [
+        {"title":"Passeport d’un majeur : première demande","organization":"Service-Public / ministère de l’Intérieur","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F14929","sourceVerifiedOn":"2026-04-08","checkedOn":"2026-12-17"}
+      ]
+    },
+    {
+      "id": "fr-id-card-adult-first",
+      "category": "identity_card",
+      "title": "Carte nationale d’identité, première demande d’un majeur",
+      "audience": "Personne majeure demandant une première carte d’identité française.",
+      "conditions": ["Procédure et justificatifs dépendent du lieu de demande et de la possession/validité d’un passeport.", "Dépôt personnel dans une mairie équipée; présence requise pour les empreintes; pré-demande facultative.", "Carte gratuite selon la fiche consultée."],
+      "documents": ["Photo d’identité de moins de 6 mois.", "Justificatif de domicile de moins d’un an.", "Passeport valide ou expiré depuis moins de 5 ans, si disponible.", "Si absence de passeport valide ou document plus ancien: acte de naissance récent si l’état civil n’est pas dématérialisé; preuve de nationalité si nécessaire.", "Numéro ou QR code de pré-demande si utilisée."],
+      "branches": ["Mineur, renouvellement, perte/vol et demande à l’étranger non détaillés dans cette entrée."],
+      "status": "summary_partial",
+      "sources": [
+        {"title":"Carte d’identité d’un majeur : première demande","organization":"Service-Public / ministère de l’Intérieur","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F1341","sourceVerifiedOn":"2026-04-08","checkedOn":"2026-12-17"}
+      ]
+    },
+    {
+      "id": "fr-visa-entry",
+      "category": "visa_entry",
+      "title": "Visa et entrée en France",
+      "audience": "Voyageur dont le besoin de visa dépend notamment de sa nationalité, résidence, durée et motif.",
+      "conditions": ["Évaluer le besoin de visa et le parcours avec l’assistant France-Visas.", "Le portail décrit information, demande en ligne, rendez-vous, dépôt du dossier et suivi."],
+      "documents": ["Le dossier personnalisé détermine les pièces; ne pas utiliser une liste générique.", "Le portail indique de présenter le formulaire CERFA et le récépissé imprimés au rendez-vous."],
+      "branches": ["Tourisme, études, activité professionnelle et motifs familiaux ont des parcours distincts.", "Conditions du pays de résidence et du consulat concerné à confirmer."],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {"title":"France-Visas — portail officiel des visas","organization":"Ministère de l’Europe et des Affaires étrangères; ministère de l’Intérieur","url":"https://france-visas.gouv.fr/","sourceVerifiedOn":null,"checkedOn":"2026-12-17","note":"Le portail a été consulté; certaines pages détaillées refusaient l’accès automatisé."}
+      ]
+    },
+    {
+      "id": "fr-marriage-civil",
+      "category": "marriage_documents",
+      "title": "Mariage civil en France",
+      "audience": "Futurs époux souhaitant faire célébrer un mariage civil en France.",
+      "conditions": ["En principe, être majeur, consentir librement et ne pas être dans un lien de parenté/alliance interdit.", "Déposer le dossier auprès d’une mairie compétente; un lien durable avec la commune doit être établi.", "Des règles propres à la nationalité étrangère et à certaines situations s’appliquent."],
+      "documents": ["Pièce d’identité originale et copie pour chacun.", "Justificatif récent de domicile ou résidence pour chacun.", "Documents additionnels selon situation; utiliser le simulateur officiel et fournir les originaux demandés."],
+      "branches": ["Hébergement, résidence étudiante, absence de domicile, incarcération, nationalité étrangère et résidence à l’étranger modifient les justificatifs ou la commune possible."],
+      "status": "summary_partial",
+      "sources": [
+        {"title":"Mariage en France","organization":"Service-Public / DILA; ministère de la Justice","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F930","sourceVerifiedOn":"2026-10-28","checkedOn":"2026-12-17"},
+        {"title":"Vérifier les documents à fournir pour se marier","organization":"Service-Public","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/R65066","sourceVerifiedOn":null,"checkedOn":"2026-12-17"}
+      ]
+    },
+    {
+      "id": "fr-divorce-mutual",
+      "category": "divorce_documents",
+      "title": "Divorce par consentement mutuel",
+      "audience": "Époux entièrement d’accord sur le principe du divorce et ses conséquences.",
+      "conditions": ["Convention préparée avec les avocats et déposée chez un notaire, sauf exceptions.", "Une procédure judiciaire peut s’appliquer si un enfant mineur demande à être entendu ou si un époux fait l’objet d’une mesure de protection."],
+      "documents": ["Convention de divorce réglant les conséquences, dont enfants et partage des biens.", "État liquidatif du régime matrimonial ou déclaration qu’il n’y a rien à liquider/partager.", "Informations et document relatifs au droit de l’enfant mineur à demander une audition, selon le cas."],
+      "branches": ["Reconnaissance du divorce dans un autre pays à vérifier auprès de ce pays."],
+      "status": "summary_partial",
+      "sources": [
+        {"title":"Divorce par consentement mutuel","organization":"Service-Public / DILA","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F10567","sourceVerifiedOn":"2026-11-19","checkedOn":"2026-12-17"}
+      ]
+    },
+    {
+      "id": "fr-divorce-judicial",
+      "category": "divorce_documents",
+      "title": "Divorce judiciaire",
+      "audience": "Époux ne parvenant pas à un accord sur les conséquences du divorce.",
+      "conditions": ["Procédure devant le juge aux affaires familiales.", "Chaque époux doit prendre un avocat."],
+      "documents": ["Assignation ou requête préparée avec l’avocat; l’assignation indique notamment l’audience et une proposition de partage du patrimoine.", "Justificatifs liés aux demandes sur les enfants, biens et mesures provisoires selon le dossier.", "La fiche mentionne un timbre fiscal de 50 €, sous réserve d’exemption pour l’aide juridictionnelle."],
+      "branches": ["Compétence territoriale et pièces varient avec la résidence familiale, les enfants et la voie procédurale."],
+      "status": "summary_partial",
+      "sources": [
+        {"title":"Divorce judiciaire : procédure","organization":"Service-Public / DILA","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F35837","sourceVerifiedOn":"2026-09-11","checkedOn":"2026-12-17"}
+      ]
+    },
+    {
+      "id": "fr-residence-over-3-months",
+      "category": "residence",
+      "title": "Séjour de plus de trois mois en France",
+      "audience": "Majeur étranger souhaitant séjourner en France plus de trois mois.",
+      "conditions": ["Les citoyens de l’EEE et les Suisses ne sont pas soumis à l’obligation générale de titre de séjour décrite par la fiche.", "Les ressortissants algériens relèvent de titres spécifiques.", "Pour les autres nationalités, la fiche cite notamment visa de long séjour ou titre de séjour."],
+      "documents": ["Dépendent du titre et du motif exact; sélectionner la fiche de la catégorie correspondante dans l’index officiel."],
+      "branches": ["Études, travail, famille, visiteur, talent, protection et autres motifs ont des régimes distincts.", "Outre-mer et situations particulières à vérifier séparément."],
+      "status": "summary_partial",
+      "sources": [
+        {"title":"Quels titres de séjour pour rester plus de 3 mois ?","organization":"Service-Public / DILA","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F39","sourceVerifiedOn":"2026-07-08","checkedOn":"2026-12-17"},
+        {"title":"Titres, cartes de séjour et documents de circulation","organization":"Service-Public","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/N110","sourceVerifiedOn":null,"checkedOn":"2026-12-17"}
+      ]
+    },
+    {
+      "id": "fr-depart",
+      "category": "departure",
+      "title": "Départ de France — voyages et autorisation de sortie du territoire",
+      "audience": "Voyageurs quittant la France; règle détaillée ici pour certains mineurs.",
+      "conditions": ["Les formalités d’entrée du pays de destination dépendent de la nationalité et de l’itinéraire.", "Un mineur français vivant en France ou un mineur étranger y résidant habituellement a besoin d’une AST s’il voyage sans personne titulaire de l’autorité parentale."],
+      "documents": ["Pour le cas AST: formulaire signé, copie lisible du titre d’identité du parent signataire et pièce d’identité/passeport propre au mineur; visa de destination si nécessaire."],
+      "branches": ["Exceptions pour mineurs résidant à l’étranger, voyage avec parent, opposition/interdiction de sortie et outre-mer.", "Aucune règle générale de sortie pour tous les adultes n’est affirmée dans cette fiche."],
+      "status": "limited_scope",
+      "sources": [
+        {"title":"Autorisation de sortie du territoire (AST)","organization":"Service-Public / DILA","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F1359","sourceVerifiedOn":"2026-10-30","checkedOn":"2026-12-17"},
+        {"title":"Conseils aux voyageurs","organization":"Ministère de l’Europe et des Affaires étrangères","url":"https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs","sourceVerifiedOn":null,"checkedOn":"2026-12-17"}
+      ]
+    },
+    {
+      "id": "fr-asylum",
+      "category": "asylum_refuge",
+      "title": "Demande d’asile et protection en France",
+      "audience": "Personne souhaitant demander l’asile à la frontière ou déjà présente en France.",
+      "conditions": ["À la frontière, signaler la demande à la police aux frontières; l’enregistrement et l’orientation dépendent du lieu et du parcours.", "Sur le territoire, l’Ofpra décrit un passage par une SPADA puis le guichet compétent (GUDA ou dispositif France Asile selon le lieu) avant la procédure Ofpra."],
+      "documents": ["Les pièces dépendent du dossier et des documents disponibles; suivre les instructions de l’autorité et de l’Ofpra. Cette amorce ne prétend pas fournir une liste exhaustive de preuves."],
+      "branches": ["Compétence européenne, âge/empreintes, outre-mer et mise en œuvre du Pacte européen sur la migration et l’asile nécessitent une vérification spécifique."],
+      "status": "update_required",
+      "sources": [
+        {"title":"Demande d’asile","organization":"Service-Public / DILA","url":"https://www.service-public.gouv.fr/particuliers/vosdroits/F2232","sourceVerifiedOn":"2025-05-07","checkedOn":"2026-12-17","note":"La page indique être en cours de mise à jour et mentionne des textes d’application publiés en 2026."},
+        {"title":"Demander l’asile — étapes SPADA, guichet et Ofpra","organization":"Office français de protection des réfugiés et apatrides (Ofpra)","url":"https://www.ofpra.gouv.fr/demander-lasile","sourceVerifiedOn":null,"checkedOn":"2026-12-17"}
+      ]
+    }
+  ]
+}

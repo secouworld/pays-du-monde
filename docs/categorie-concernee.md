@@ -1,4 +1,4 @@
-# Nouvelles catégories — Pays du monde
+# Nouvelles catégories consolidées — Pays du monde
 
 Ressources documentaires de référence sur les pays du monde.
 

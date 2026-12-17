@@ -1,7 +1,7 @@
 # pays-du-monde
 
 🟩 **Catégorie :** Autre  
-📁 **Secteur :** Nouvelles catégories — Pays du monde  
+📁 **Secteur :** Nouvelles catégories consolidées — Pays du monde  
 🔗 **Lien :** https://github.com/secouworld/pays-du-monde
 
 ## Description
@@ -28,7 +28,7 @@ Ressources documentaires de référence sur les pays du monde.
 ## Classement et suivi
 
 - **Catégorie :** Autre
-- **Secteur :** Nouvelles catégories — Pays du monde
+- **Secteur :** Nouvelles catégories consolidées — Pays du monde
 - **Lien :** https://github.com/secouworld/pays-du-monde
 - **Description :** Ressources documentaires de référence sur les pays du monde.
 

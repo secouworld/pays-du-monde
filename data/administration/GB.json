@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "country": "Royaume-Uni",
+  "countryCode": "GB",
+  "jurisdiction": "Royaume-Uni; plusieurs démarches relèvent de juridictions distinctes, notamment Angleterre et pays de Galles, Écosse et Irlande du Nord.",
+  "checkedOn": "2026-12-17",
+  "coverage": "Partielle; relevé documentaire initial de sources officielles, sans liste exhaustive de profils ou de pièces.",
+  "disclaimer": "Information documentaire, non exhaustive et non constitutive d’un conseil juridique individuel. Vérifier les règles, frais et pièces auprès de l’autorité compétente avant chaque demande.",
+  "reuseLicence": "Open Government Licence v3.0, sous réserve des exceptions et droits de tiers applicables.",
+  "reuseLicenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0.",
+  "procedures": [
+    {
+      "id": "gb-first-adult-passport",
+      "category": "passport",
+      "title": "Premier passeport britannique pour adulte",
+      "audience": "Personne de nationalité britannique âgée d’au moins 16 ans (ou qui aura 16 ans dans les 3 semaines), n’ayant jamais eu de passeport britannique.",
+      "conditions": [
+        "L’éligibilité à un passeport britannique dépend de la nationalité britannique; le guide distingue plusieurs catégories de nationalité.",
+        "Demande en ligne ou sur formulaire papier depuis le Royaume-Uni; la voie de demande depuis l’étranger est différente.",
+        "Le passeport adulte est valable 10 ans selon la page consultée."
+      ],
+      "documents": [
+        "Les pièces justificatives exactes et les règles de photo/identité doivent être vérifiées dans le parcours officiel correspondant au profil.",
+        "Si la personne a une double nationalité, les nom et genre du passeport non britannique doivent correspondre à ceux demandés pour le passeport britannique."
+      ],
+      "branches": [
+        "Renouvellement, passeport enfant, perte/vol, demande urgente et demande à l’étranger ont des parcours distincts.",
+        "La page consultée indique des frais de £102 en ligne ou £115.50 par formulaire papier; vérifier le tarif en vigueur avant paiement."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Getting your first adult passport",
+          "organization": "GOV.UK / HM Passport Office",
+          "url": "https://www.gov.uk/apply-first-adult-passport",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "title": "Passport fees",
+          "organization": "GOV.UK / HM Passport Office",
+          "url": "https://www.gov.uk/passport-fees",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gb-national-identity-card",
+      "category": "identity_card",
+      "title": "Carte nationale d’identité — état des sources officielles consultées",
+      "audience": "Personne cherchant une voie générale de demande de carte nationale d’identité britannique.",
+      "conditions": [
+        "L’Identity Documents Act 2010 a abrogé l’Identity Cards Act 2006 et prévoit l’annulation des cartes d’identité concernées.",
+        "Aucune procédure actuelle générale de demande d’une carte nationale d’identité n’a été identifiée dans les sources consultées."
+      ],
+      "documents": [
+        "Aucune liste de pièces n’est fournie : cette fiche n’identifie pas de procédure générale actuelle de demande."
+      ],
+      "branches": [
+        "Cette constatation ne signifie pas qu’il n’existe aucun document d’identité, titre de séjour ou justificatif utilisable au Royaume-Uni.",
+        "Les exigences de preuve d’identité varient selon le service demandé; consulter l’autorité concernée."
+      ],
+      "status": "official_route_not_identified",
+      "sources": [
+        {
+          "title": "Identity Documents Act 2010, section 1 — Repeal of Identity Cards Act 2006",
+          "organization": "legislation.gov.uk / The National Archives",
+          "url": "https://www.legislation.gov.uk/ukpga/2010/40/section/1",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gb-entry-visa-eta",
+      "category": "visa_entry",
+      "title": "Entrer au Royaume-Uni — visa ou autorisation électronique de voyage (ETA)",
+      "audience": "Voyageur dont le besoin de visa ou d’ETA dépend notamment de sa nationalité, du motif et du séjour prévu.",
+      "conditions": [
+        "Utiliser le vérificateur officiel pour déterminer si un visa ou une ETA est requis.",
+        "Une ETA permet de voyager vers le Royaume-Uni, Jersey, Guernesey ou l’île de Man pour des motifs admissibles et jusqu’à 6 mois; elle ne garantit pas l’admission.",
+        "Chaque personne, y compris un enfant, doit avoir sa propre ETA lorsqu’elle est requise."
+      ],
+      "documents": [
+        "La demande dépend du parcours et du statut; suivre le vérificateur et les instructions de la demande officielle.",
+        "La fiche ETA consultée indique un coût de £20; éviter les intermédiaires qui facturent davantage et vérifier le tarif courant."
+      ],
+      "branches": [
+        "Nationalité britannique ou irlandaise et certaines personnes disposant déjà d’une permission de séjour peuvent être exemptées d’ETA; vérifier individuellement.",
+        "Visas de travail, d’études, de famille, de long séjour et transit ont des règles distinctes."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "Check if you need a UK visa",
+          "organization": "GOV.UK / UK Visas and Immigration",
+          "url": "https://www.gov.uk/check-uk-visa",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "title": "Get an electronic travel authorisation (ETA) to visit the UK",
+          "organization": "GOV.UK / UK Visas and Immigration",
+          "url": "https://www.gov.uk/eta",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gb-immigration-status-evisa",
+      "category": "residence",
+      "title": "Accéder à un visa électronique (eVisa) et prouver son statut",
+      "audience": "Personne ayant une autorisation d’immigration britannique enregistrée sous forme numérique.",
+      "conditions": [
+        "Un eVisa enregistre l’identité, le statut d’immigration et ses conditions, par exemple le droit de travailler ou d’étudier.",
+        "Un compte UKVI est nécessaire pour accéder à l’eVisa; il peut être créé sans frais selon le guide consulté.",
+        "Cette fiche concerne l’accès et la preuve d’un statut déjà accordé, pas l’obtention initiale d’un visa ou d’un droit de séjour."
+      ],
+      "documents": [
+        "Créer ou utiliser un compte UKVI et suivre les indications officielles pour associer les informations du passeport ou document de voyage."
+      ],
+      "branches": [
+        "La procédure initiale dépend du type de visa ou de permission demandé.",
+        "Les anciennes cartes et vignettes peuvent avoir des règles transitoires propres; vérifier leur validité dans la page officielle."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "eVisas: access and use your online immigration status",
+          "organization": "GOV.UK / UK Visas and Immigration",
+          "url": "https://www.gov.uk/evisa",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gb-marriage-england-wales",
+      "category": "marriage_documents",
+      "title": "Mariage ou partenariat civil en Angleterre et au pays de Galles",
+      "audience": "Couple souhaitant se marier ou former un partenariat civil en Angleterre ou au pays de Galles.",
+      "conditions": [
+        "Le guide indique que les deux personnes doivent avoir 18 ans ou plus, ne pas déjà être mariées ou en partenariat civil et ne pas être étroitement apparentées.",
+        "Une personne venant de l’extérieur du Royaume-Uni ou de l’Irlande peut devoir demander un visa adapté au mariage."
+      ],
+      "documents": [
+        "Le guide général renvoie aux démarches et exigences propres au lieu et à la situation; il ne fournit pas une liste universelle de pièces pour tous les couples."
+      ],
+      "branches": [
+        "Les règles sont différentes en Écosse et en Irlande du Nord.",
+        "Nationalité, statut migratoire, lieu et type de cérémonie peuvent modifier la démarche."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Marriages and civil partnerships in England and Wales",
+          "organization": "GOV.UK",
+          "url": "https://www.gov.uk/marriages-civil-partnerships",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gb-divorce-england-wales",
+      "category": "divorce_documents",
+      "title": "Divorce en Angleterre et au pays de Galles",
+      "audience": "Personne souhaitant demander le divorce en Angleterre ou au pays de Galles.",
+      "conditions": [
+        "Le guide indique que le mariage doit durer depuis plus d’un an, que la relation soit définitivement rompue et que le mariage soit reconnu juridiquement au Royaume-Uni.",
+        "La procédure est différente en Écosse et en Irlande du Nord."
+      ],
+      "documents": [
+        "Noms complets et adresses des deux époux.",
+        "Certificat de mariage original ou copie certifiée; traduction certifiée si le document n’est pas en anglais.",
+        "Preuve de changement de nom si le nom a changé depuis le mariage."
+      ],
+      "branches": [
+        "La page consultée indique un frais de demande de £628; une aide aux frais peut être demandée selon la situation. Vérifier le montant et l’admissibilité avant le dépôt.",
+        "Les arrangements concernant enfants, finances et logement sont des étapes distinctes de la procédure."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Get a divorce",
+          "organization": "GOV.UK / HM Courts & Tribunals Service",
+          "url": "https://www.gov.uk/divorce",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "title": "Apply for a divorce online or by post",
+          "organization": "GOV.UK / HM Courts & Tribunals Service",
+          "url": "https://www.gov.uk/divorce/file-for-divorce",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gb-asylum",
+      "category": "asylum_refuge",
+      "title": "Demander l’asile au Royaume-Uni",
+      "audience": "Personne ayant quitté son pays et craignant d’y retourner en raison de persécutions.",
+      "conditions": [
+        "Le guide officiel décrit l’asile comme une demande de protection pour une personne qui ne peut retourner dans son pays par crainte de persécution.",
+        "La demande doit être faite à l’arrivée au Royaume-Uni ou dès qu’il devient dangereux de retourner dans le pays d’origine, selon le guide.",
+        "Le parcours comprend normalement une réunion de screening avec un agent de l’immigration; si la demande peut être examinée au Royaume-Uni, un entretien d’asile suit, avec possibilité d’un entretien unique de protection."
+      ],
+      "documents": [
+        "Le guide consulté n’établit pas de liste universelle de documents à joindre; suivre les instructions du Home Office et fournir les éléments disponibles pertinents à la situation."
+      ],
+      "branches": [
+        "L’accès au travail pendant l’examen de la demande est généralement interdit selon le guide, sous réserve des règles et exceptions en vigueur.",
+        "Les enfants qui demandent seuls, l’aide juridique, le soutien matériel et les étapes après le screening ont des pages distinctes."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Claim asylum in the UK",
+          "organization": "GOV.UK / Home Office",
+          "url": "https://www.gov.uk/claim-asylum",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gb-departure",
+      "category": "departure",
+      "title": "Quitter le Royaume-Uni — formalités de voyage",
+      "audience": "Voyageur quittant le Royaume-Uni pour l’étranger.",
+      "conditions": [
+        "Les exigences de passeport, visa et autorisation d’entrée relèvent aussi du pays de destination et dépendent de la nationalité et de l’itinéraire.",
+        "Aucune procédure générale d’autorisation de sortie du Royaume-Uni n’est établie par les sources consultées ici."
+      ],
+      "documents": [
+        "Vérifier la validité du document de voyage et les exigences du pays de destination auprès des autorités officielles concernées."
+      ],
+      "branches": [
+        "Transit, statut migratoire, restrictions individuelles et règles des territoires britanniques peuvent modifier les exigences."
+      ],
+      "status": "limited_scope",
+      "sources": [
+        {
+          "title": "Foreign travel advice",
+          "organization": "GOV.UK / Foreign, Commonwealth & Development Office",
+          "url": "https://www.gov.uk/foreign-travel-advice",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "title": "Passports",
+          "organization": "GOV.UK / HM Passport Office",
+          "url": "https://www.gov.uk/browse/abroad/passports",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

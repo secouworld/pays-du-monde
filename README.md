@@ -28,7 +28,7 @@ Ces fiches sont un point de départ, pas une couverture mondiale ni une garantie
 - La fiche France cite Service-Public, France-Visas, l’Ofpra et le ministère français des Affaires étrangères.
 - La fiche Royaume-Uni cite GOV.UK et legislation.gov.uk; mariage et divorce sont explicitement limités à l’Angleterre et au pays de Galles lorsque la source l’indique.
 - La fiche États-Unis cite USA.gov, TSA et USCIS; les procédures locales de mariage, divorce et identité restent à vérifier auprès de chaque État ou territoire.
-- Projet de référence cité dans la version initiale : [RestCountries](https://github.com/restcountries/RestCountries); vérifier sa licence et son état avant toute intégration.
+- Jeu de données de référence : [mledoze/countries](https://github.com/mledoze/countries), licence de base de données [ODbL-1.0](https://opendatacommons.org/licenses/odbl/1-0/) vérifiée dans les métadonnées GitHub. Examiner les obligations d’attribution et de partage à l’identique avant toute réutilisation; cette licence ne doit pas être présentée comme une licence logicielle.
 - Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
 
 ## Statut et licence

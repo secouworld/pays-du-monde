@@ -4,7 +4,7 @@
   "countryCode": "CA",
   "jurisdiction": "Canada; procédures fédérales et provinciales/territoriales. Carte d'identité, mariage et exemple de divorce à traiter selon la juridiction; exemple provincial pour l'Ontario.",
   "checkedOn": "2026-12-18",
-  "coverage": "Partielle; sources officielles fédérales et exemple Ontario. Divorce: documents/conditions non résumés car la source Justice Canada n'était pas récupérable à la vérification.",
+  "coverage": "Partielle; sources officielles fédérales et exemples Ontario. Divorce: dépôt familial en Ontario décrit partiellement; conditions fédérales non résumées car la source Justice Canada n'était pas récupérable à la vérification.",
   "disclaimer": "Information documentaire, non exhaustive et non constitutive d’un conseil juridique individuel. Vérifier les règles, frais, pièces et autorités compétentes avant chaque demande.",
   "procedures": [
     {
@@ -174,20 +174,32 @@
     {
       "id": "ca-divorce-source-gap",
       "category": "divorce_documents",
-      "title": "Divorce — documents et procédure non résumés",
+      "title": "Divorce — dépôt familial en Ontario, exemple provincial",
       "audience": "Personne recherchant les démarches de divorce applicables au Canada.",
       "conditions": [
+        "En Ontario, la page officielle indique que la plupart des documents de droit de la famille, y compris une demande de divorce simple ou conjointe, peuvent être soumis en ligne lorsque la procédure est appropriée.",
         "Les exigences, formulaires et dépôt doivent être vérifiés auprès du tribunal compétent dans la province ou le territoire concerné."
       ],
       "documents": [
-        "Aucune liste de pièces n'est affirmée : la source officielle détaillée n'a pas pu être récupérée pendant cette vérification."
+        "L'Ontario demande de compléter, signer et dater les documents requis; certains doivent être attestés sous serment ou affirmation. Les pièces applicables dépendent du dossier et des règles du tribunal.",
+        "Pour le dépôt en ligne, les documents doivent être enregistrés individuellement au format PDF ou Word; un numéro de dossier est demandé pour une affaire existante."
       ],
       "branches": [
-        "Les règles de compétence et de dépôt varient selon la province ou le territoire.",
+        "Depuis le 14 octobre 2025, la région de Toronto utilise le portail public des tribunaux de l'Ontario; le portail Family Submissions Online reste disponible pour les autres régions.",
+        "Le dépôt en ligne n'est pas utilisable pour une audience urgente ni pour une échéance ou une audience à trois jours ouvrables ou moins, selon les conditions détaillées par l'Ontario.",
+        "Des frais peuvent s'appliquer selon le tribunal et le dossier; la page officielle précise les possibilités d'exonération et les exceptions.",
+        "Les règles de compétence et de dépôt varient selon la province ou le territoire; cet exemple ne couvre que l'Ontario.",
         "La loi fédérale officielle est liée, mais l'accès automatisé a répondu 403; son contenu n'est pas résumé ici."
       ],
-      "status": "source_access_blocked",
+      "status": "jurisdiction_example_partial",
       "sources": [
+        {
+          "title": "File family court documents online",
+          "organization": "Gouvernement de l'Ontario",
+          "url": "https://www.ontario.ca/page/file-family-court-documents-online",
+          "checkedOn": "2026-12-18",
+          "note": "Exemple Ontario; consulter les conditions, exceptions et versions à jour."
+        },
         {
           "title": "Divorce Act",
           "organization": "Department of Justice Canada",

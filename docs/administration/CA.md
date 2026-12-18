@@ -58,13 +58,18 @@ Pour la demande, la page ServiceOntario indique **deux pièces d’identité dé
 
 Ce résumé s’applique à l’Ontario seulement. Vérifier l’âge, le consentement, les pièces, les frais et les étapes auprès de l’autorité de la province ou du territoire concerné.
 
-## Divorce — conditions et documents à confirmer par juridiction
+## Divorce — exemple de dépôt familial en Ontario
 
-Le Canada a un cadre fédéral du divorce, tandis que les démarches, formulaires et dépôts relèvent aussi des tribunaux compétents selon la province ou le territoire. Cette fiche ne fournit **aucune liste de pièces ni condition de dépôt** : la page officielle Justice Canada n’a pas pu être récupérée pendant la vérification et le texte officiel de la loi a renvoyé un refus d’accès automatisé.
+Le Canada a un cadre fédéral du divorce, tandis que les démarches, formulaires et dépôts relèvent aussi des tribunaux compétents selon la province ou le territoire. En Ontario, la page officielle indique que la plupart des documents familiaux, notamment une demande de divorce simple ou conjointe, peuvent être soumis en ligne lorsque ce mode de dépôt convient.
 
+Les documents requis doivent être complétés, signés et datés; certains nécessitent une affirmation ou un serment. Pour le dépôt en ligne, ils doivent être enregistrés individuellement en PDF ou Word; un numéro de dossier est nécessaire pour une affaire existante. Les formulaires et justificatifs dépendent du dossier : consulter la page et les règles du tribunal plutôt que supposer une liste universelle.
+
+Depuis le 14 octobre 2025, les dépôts familiaux en ligne dans la région de Toronto passent par le portail public des tribunaux de l’Ontario; le portail Family Submissions Online reste disponible pour les autres régions. La page exclut notamment les audiences urgentes et certaines échéances ou audiences à trois jours ouvrables ou moins : vérifier ses conditions précises. Des frais peuvent s’appliquer selon le tribunal et le dossier; des exemptions et exceptions sont précisées sur le site officiel.
+
+- [Déposer des documents de droit de la famille en ligne — Ontario](https://www.ontario.ca/page/file-family-court-documents-online) — source de cet exemple provincial.
 - [Loi sur le divorce — ministère de la Justice Canada](https://laws-lois.justice.gc.ca/eng/acts/D-3.4/) — lien officiel; accès automatisé refusé le 18 décembre 2026, contenu non résumé ici.
 
-Avant d’agir, utiliser les instructions à jour du tribunal ou de l’autorité de la province/du territoire; vérifier notamment la résidence, les enfants, les biens, les traductions, les frais et les formulaires applicables. La lacune de source demeure à compléter.
+La source fédérale détaillée reste inaccessible au contrôle automatisé; les conditions fédérales ne sont donc pas résumées. Avant d’agir, utiliser les instructions à jour du tribunal ou de l’autorité de la province/du territoire; vérifier notamment la résidence, les enfants, les biens, les traductions, les frais et les formulaires applicables.
 
 ## Demande d’asile / protection des réfugiés
 

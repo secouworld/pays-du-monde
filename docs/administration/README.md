@@ -12,7 +12,7 @@ Chaque fiche porte une juridiction et un profil précis. Les exigences ne se gé
 - [Données structurées Royaume-Uni](../../data/administration/GB.json)
 - [États-Unis (US)](US.md) — passeport, REAL ID, index de visa d’immigrant, résidence permanente, aiguillage vers les autorités locales, asile et départ.
 - [Données structurées États-Unis](../../data/administration/US.json)
-- [Suisse (CH)](CH.md) — actes d'état civil et orientation sur l'entrée, le travail et l'asile; couverture partielle.
+- [Suisse (CH)](CH.md) — passeport et identité suisses, actes d'état civil et orientation sur l'entrée, le travail et l'asile; couverture partielle.
 - [Données structurées Suisse](../../data/administration/CH.json)
 
 Les pages officielles sont citées avec leur date de vérification éditoriale lorsqu’elle est affichée et la date à laquelle le lien a été contrôlé. Les démarches peuvent changer : confirmer les exigences auprès de l’autorité compétente juste avant de déposer un dossier. Cette documentation est informative, non exhaustive et ne constitue pas un conseil juridique individuel.

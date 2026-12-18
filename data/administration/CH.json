@@ -4,9 +4,66 @@
   "countryCode": "CH",
   "jurisdiction": "Suisse; la compétence de l'office de l'état civil dépend du document demandé.",
   "checkedOn": "2026-12-18",
-  "coverage": "Partielle : actes d'état civil et orientation vers les pages officielles sur l'entrée, le travail et l'asile. Passeport, identité, mariage, divorce, autres types de séjour et départ ne sont pas documentés.",
+  "coverage": "Partielle : passeport et carte d'identité suisses, actes d'état civil et orientation sur l'entrée, le travail et l'asile. Mariage, divorce, autres types de séjour et départ ne sont pas documentés.",
   "disclaimer": "Information documentaire, non exhaustive et non constitutive d'un conseil juridique individuel. Vérifier les règles, frais, pièces et autorités compétentes avant chaque demande.",
   "procedures": [
+    {
+      "id": "ch-swiss-passport",
+      "category": "passport",
+      "title": "Commander un passeport suisse",
+      "audience": "Citoyenne ou citoyen suisse, en Suisse ou domicilié à l'étranger.",
+      "conditions": [
+        "Fedpol indique qu'un passeport peut être commandé seul ou avec une carte d'identité; les modalités dépendent du lieu de domicile."
+      ],
+      "documents": [
+        "Consulter le bureau cantonal ou la représentation suisse compétente pour les documents et formalités applicables."
+      ],
+      "branches": [
+        "En Suisse, la page indique une commande en ligne, par téléphone ou auprès du bureau cantonal des passeports.",
+        "Depuis l'étranger, la demande en ligne est suivie d'une invitation à la représentation compétente pour la saisie des données.",
+        "Vérifier sur les pages officielles les frais, délais, conditions et particularités selon le profil."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Commander",
+          "organization": "Office fédéral de la police (fedpol)",
+          "url": "https://www.fedpol.admin.ch/fr/commander",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "title": "Prix, validité et délais de livraison",
+          "organization": "Office fédéral de la police (fedpol)",
+          "url": "https://www.fedpol.admin.ch/fr/prix-validite-et-delais-de-livraison",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ch-swiss-identity-card",
+      "category": "identity_card",
+      "title": "Commander une carte d'identité suisse",
+      "audience": "Citoyenne ou citoyen suisse, en Suisse ou domicilié à l'étranger.",
+      "conditions": [
+        "Fedpol distingue la carte sans puce de la carte biométrique et indique que la carte peut être commandée seule ou avec le passeport."
+      ],
+      "documents": [
+        "Vérifier les justificatifs et modalités auprès du bureau cantonal, de la commune si elle est compétente, ou de la représentation suisse."
+      ],
+      "branches": [
+        "Dans les cantons qui le prévoient, la carte non biométrique peut être obtenue auprès des communes; la carte biométrique suit le processus du passeport.",
+        "Les règles de commande depuis l'étranger et les frais sont indiqués par fedpol."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Commander",
+          "organization": "Office fédéral de la police (fedpol)",
+          "url": "https://www.fedpol.admin.ch/fr/commander",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    },
     {
       "id": "ch-civil-status-certificates",
       "category": "civil_status",

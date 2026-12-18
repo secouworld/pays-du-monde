@@ -4,7 +4,13 @@
 
 **Vérification de la source :** 18 décembre 2026.
 
-**Couverture : partielle.** Les actes d'état civil et des orientations vers les informations sur l'entrée, le travail et l'asile sont abordés. Cette fiche n'est pas un conseil juridique individuel; les règles, justificatifs et frais dépendent de la situation.
+**Couverture : partielle.** Les documents d'identité suisses, les actes d'état civil et des orientations sur l'entrée, le travail et l'asile sont abordés. Cette fiche n'est pas un conseil juridique individuel; les règles, justificatifs et frais dépendent de la situation.
+
+## Passeport et carte d'identité suisses
+
+Selon [fedpol — Commander](https://www.fedpol.admin.ch/fr/commander), les citoyennes et citoyens suisses peuvent demander le passeport et la carte séparément ou ensemble. En Suisse, la page présente la commande en ligne, par téléphone ou auprès du bureau cantonal des passeports. Dans les cantons qui le prévoient, la carte d'identité non biométrique peut aussi être obtenue auprès des communes; la carte biométrique suit le processus du passeport.
+
+Pour une personne domiciliée à l'étranger, fedpol décrit une demande en ligne puis une invitation à la représentation suisse compétente pour la saisie des données. Consulter les instructions applicables au domicile et au profil, notamment pour les justificatifs et la saisie. Les [prix, durées et délais](https://www.fedpol.admin.ch/fr/prix-validite-et-delais-de-livraison) doivent être vérifiés au moment de la demande.
 
 ## Commander un acte de l'état civil
 
@@ -24,4 +30,4 @@ Le SEM présente le [système d'asile suisse](https://www.sem.admin.ch/fr/le-sys
 
 ## Limites
 
-Les demandes de passeport et de pièce d'identité, le mariage, le divorce, les autres motifs de séjour et le départ ne sont pas encore documentés pour la Suisse. Les informations sur l'entrée, le travail et l'asile restent des orientations, non des listes complètes d'exigences. Le [portail ch.ch](https://www.ch.ch/fr/) permet de rechercher des informations officielles complémentaires.
+Le mariage, le divorce, les autres motifs de séjour et le départ ne sont pas encore documentés pour la Suisse. Les informations sur les documents, l'entrée, le travail et l'asile restent partielles, non des listes complètes d'exigences. Le [portail ch.ch](https://www.ch.ch/fr/) permet de rechercher des informations officielles complémentaires.

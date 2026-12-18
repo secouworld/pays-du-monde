@@ -4,7 +4,7 @@
   "countryCode": "CH",
   "jurisdiction": "Suisse; la compétence de l'office de l'état civil dépend du document demandé.",
   "checkedOn": "2026-12-18",
-  "coverage": "Très partielle : orientation pour les actes d'état civil seulement; passeport, identité, visa, séjour, mariage, divorce, asile et départ ne sont pas documentés.",
+  "coverage": "Partielle : actes d'état civil et orientation vers les pages officielles sur l'entrée, le travail et l'asile. Passeport, identité, mariage, divorce, autres types de séjour et départ ne sont pas documentés.",
   "disclaimer": "Information documentaire, non exhaustive et non constitutive d'un conseil juridique individuel. Vérifier les règles, frais, pièces et autorités compétentes avant chaque demande.",
   "procedures": [
     {
@@ -29,6 +29,81 @@
           "title": "Commander des actes de l'état civil",
           "organization": "ch.ch, portail des autorités suisses",
           "url": "https://www.ch.ch/fr/documents-et-extraits/documents-d-etat-civil/",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ch-entry-visa",
+      "category": "visa_entry",
+      "title": "Entrée en Suisse — visa et documents",
+      "audience": "Personne préparant une entrée en Suisse; exigences à vérifier selon son profil et son motif.",
+      "conditions": [
+        "Le SEM indique que les règles dépendent notamment de la nationalité, de la durée et du motif du séjour.",
+        "Des parcours distincts existent notamment pour les ressortissants UE/AELE et ceux des États tiers."
+      ],
+      "documents": [
+        "Vérifier les documents et, le cas échéant, le visa appropriés dans les prescriptions officielles correspondant au profil."
+      ],
+      "branches": [
+        "Une entrée, un séjour ou une activité professionnelle ne relèvent pas tous des mêmes conditions.",
+        "Les règles et calendriers peuvent évoluer; vérifier les informations officielles à jour."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "Entrer en Suisse",
+          "organization": "Secrétariat d'État aux migrations (SEM)",
+          "url": "https://www.sem.admin.ch/fr/entrer-en-suisse",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ch-work-residence",
+      "category": "residence",
+      "title": "Travailler en Suisse — orientation",
+      "audience": "Personne étrangère envisageant de travailler en Suisse.",
+      "conditions": [
+        "Le SEM distingue notamment les règles applicables aux ressortissants UE/AELE de celles des États tiers.",
+        "Les démarches et autorisations dépendent de la nationalité et de la situation; consulter la source pour les exceptions."
+      ],
+      "documents": [
+        "Vérifier les pièces et formalités auprès du SEM et des autorités compétentes pour le cas précis."
+      ],
+      "branches": [
+        "Cette entrée ne couvre pas tous les motifs de séjour et ne détermine pas une admissibilité individuelle."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "Travailler en Suisse",
+          "organization": "Secrétariat d'État aux migrations (SEM)",
+          "url": "https://www.sem.admin.ch/fr/travailler-en-suisse",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ch-asylum-information",
+      "category": "asylum_refuge",
+      "title": "Système d'asile suisse — orientation",
+      "audience": "Personne recherchant les informations officielles sur la procédure d'asile en Suisse.",
+      "conditions": [
+        "Le SEM décrit les lieux de dépôt et l'examen individuel des demandes, ainsi que l'assistance juridique."
+      ],
+      "documents": [
+        "Consulter les instructions officielles et une aide juridique qualifiée pour les pièces et démarches applicables."
+      ],
+      "branches": [
+        "Cette orientation ne détermine ni l'admissibilité, ni la responsabilité d'un État, ni l'issue d'une demande."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "Le système d'asile suisse",
+          "organization": "Secrétariat d'État aux migrations (SEM)",
+          "url": "https://www.sem.admin.ch/fr/le-systeme-d-asile-suisse",
           "checkedOn": "2026-12-18"
         }
       ]

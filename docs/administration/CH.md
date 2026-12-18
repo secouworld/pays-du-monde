@@ -4,7 +4,7 @@
 
 **Vérification de la source :** 18 décembre 2026.
 
-**Couverture : très partielle.** Seule la recherche d'actes d'état civil est abordée. Cette fiche n'est pas un conseil juridique individuel; les règles, justificatifs et frais dépendent de la situation.
+**Couverture : partielle.** Les actes d'état civil et des orientations vers les informations sur l'entrée, le travail et l'asile sont abordés. Cette fiche n'est pas un conseil juridique individuel; les règles, justificatifs et frais dépendent de la situation.
 
 ## Commander un acte de l'état civil
 
@@ -12,6 +12,16 @@ Le portail officiel [ch.ch — Commander des actes de l'état civil](https://www
 
 Par exemple, la page indique l'office du lieu de naissance pour un acte de naissance. D'autres actes peuvent relever du lieu d'origine ou du lieu de domicile ou de résidence, selon le type de document et la situation. Vérifier directement les conditions permettant de demander l'acte, les pièces, les frais et les modalités avant toute démarche.
 
+## Entrée et travail
+
+Le [Secrétariat d'État aux migrations — Entrer en Suisse](https://www.sem.admin.ch/fr/entrer-en-suisse) distingue les règles selon la nationalité, la durée et le motif du séjour; sa page oriente vers les prescriptions de documents et de visas adaptées. Le fait de pouvoir entrer ne dispense pas de vérifier les règles propres à l'activité ou au séjour envisagés.
+
+La page [Travailler en Suisse](https://www.sem.admin.ch/fr/travailler-en-suisse) distingue notamment les ressortissants UE/AELE et ceux d'États tiers. Les démarches, déclarations et autorisations dépendent du profil : consulter les exceptions, l'autorité compétente et les instructions à jour avant d'agir.
+
+## Demande d'asile
+
+Le SEM présente le [système d'asile suisse](https://www.sem.admin.ch/fr/le-systeme-d-asile-suisse), les lieux de dépôt, l'examen des demandes et l'assistance juridique. Cette fiche ne détermine ni l'admissibilité, ni la responsabilité d'un État, ni l'issue d'une demande; consulter les instructions officielles et une aide juridique qualifiée pour sa situation.
+
 ## Limites
 
-Les demandes de passeport et de pièce d'identité, les visas, le séjour, le mariage, le divorce, l'asile et le départ ne sont pas encore documentés pour la Suisse. Ne pas déduire leur procédure de cette fiche. Le [portail ch.ch](https://www.ch.ch/fr/) permet de rechercher des informations officielles complémentaires.
+Les demandes de passeport et de pièce d'identité, le mariage, le divorce, les autres motifs de séjour et le départ ne sont pas encore documentés pour la Suisse. Les informations sur l'entrée, le travail et l'asile restent des orientations, non des listes complètes d'exigences. Le [portail ch.ch](https://www.ch.ch/fr/) permet de rechercher des informations officielles complémentaires.

@@ -4,6 +4,8 @@ Chaque fiche porte une juridiction et un profil précis. Les exigences ne se gé
 
 ## Fiche disponible
 
+- [Canada (CA)](CA.md) — passeport, carte photo ontarienne, visa/entrée, index de séjour, mariage ontarien, lacune documentée pour le divorce, asile et départ.
+- [Données structurées Canada](../../data/administration/CA.json)
 - [France (FR)](FR.md) — titres d’identité, visas, entrée/séjour, mariage, divorce, départ et asile.
 - [Données structurées France](../../data/administration/FR.json)
 - [Royaume-Uni (GB)](GB.md) — passeport, identité, visa/ETA, eVisa, mariage/divorce en Angleterre et au pays de Galles, asile et départ.

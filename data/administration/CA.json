@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "country": "Canada",
+  "countryCode": "CA",
+  "jurisdiction": "Canada; procédures fédérales et provinciales/territoriales. Carte d'identité, mariage et exemple de divorce à traiter selon la juridiction; exemple provincial pour l'Ontario.",
+  "checkedOn": "2026-12-18",
+  "coverage": "Partielle; sources officielles fédérales et exemple Ontario. Divorce: documents/conditions non résumés car la source Justice Canada n'était pas récupérable à la vérification.",
+  "disclaimer": "Information documentaire, non exhaustive et non constitutive d’un conseil juridique individuel. Vérifier les règles, frais, pièces et autorités compétentes avant chaque demande.",
+  "procedures": [
+    {
+      "id": "ca-adult-passport-in-canada",
+      "category": "passport",
+      "title": "Première demande de passeport canadien adulte au Canada",
+      "audience": "Citoyen canadien adulte demandant un nouveau passeport au Canada.",
+      "conditions": [
+        "Un passeport canadien est un document de voyage auquel un citoyen canadien peut demander accès.",
+        "Le parcours dépend du lieu de dépôt, de l'âge, du type de document et du fait qu'il s'agisse d'une première demande ou d'un renouvellement."
+      ],
+      "documents": [
+        "La page officielle de première demande fournit formulaires, photos et documents à joindre selon le profil; aucune liste universelle n'est reproduite ici."
+      ],
+      "branches": [
+        "Renouvellement, mineur, perte/vol, urgence, demande aux États-Unis et demande depuis l'étranger ont des parcours distincts.",
+        "Les frais sont dynamiques; la page de frais consultée a signalé un défaut de chargement pour le tarif sélectionné."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "Apply for a new adult passport in Canada",
+          "organization": "Immigration, Refugees and Citizenship Canada (IRCC)",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/new-adult-passport.html",
+          "checkedOn": "2026-12-18",
+          "sourceUpdatedOn": "2026-03-31"
+        },
+        {
+          "title": "Canadian passports and other travel documents",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports.html",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "title": "Passport and travel-document fees",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/fees.html",
+          "checkedOn": "2026-12-18",
+          "note": "The dynamic fee selected in the page did not load during automated review."
+        }
+      ]
+    },
+    {
+      "id": "ca-ontario-photo-card",
+      "category": "identity_card",
+      "title": "Ontario Photo Card — exemple provincial",
+      "audience": "Résident de l'Ontario âgé d'au moins 16 ans et ne disposant pas d'un permis de conduire, selon les conditions de ServiceOntario.",
+      "conditions": [
+        "La carte est une pièce d'identité gouvernementale provinciale; elle ne permet pas les voyages internationaux.",
+        "La page indique qu'elle ne peut pas être détenue simultanément avec certains permis ou cartes photo d'une autre juridiction."
+      ],
+      "documents": [
+        "Documents d'identité originaux pour établir le nom légal et la date de naissance; vérifier la liste officielle."
+      ],
+      "branches": [
+        "Exemple Ontario uniquement; les autres provinces et territoires ont leurs propres pièces et démarches.",
+        "Aucun parcours fédéral général de carte nationale d'identité n'est établi dans cette fiche."
+      ],
+      "status": "jurisdiction_example_partial",
+      "sources": [
+        {
+          "title": "Ontario Photo Card",
+          "organization": "Gouvernement de l'Ontario / ServiceOntario",
+          "url": "https://www.ontario.ca/page/ontario-photo-card",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ca-entry-visa-eta",
+      "category": "visa_entry",
+      "title": "Entrée au Canada — visa, eTA ou autre document",
+      "audience": "Voyageur ou personne en transit dont les exigences dépendent de la nationalité, du trajet, du document de voyage et du motif.",
+      "conditions": [
+        "Le vérificateur officiel demande le mode de transport, le statut au Canada, le motif du voyage et le code du pays inscrit sur le passeport.",
+        "Le parcours peut orienter vers une eTA, un visa de visiteur ou un passeport/document approprié."
+      ],
+      "documents": [
+        "Suivre les instructions générées pour le profil précis; aucune liste universelle de pièces n'est reproduite."
+      ],
+      "branches": [
+        "Citoyens canadiens, résidents permanents, voyageurs américains, enfants, travailleurs, étudiants et transit ont des branches distinctes."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "Check if you need a visa or eTA to travel to Canada",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "title": "Entry requirements by country or territory",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ca-residence-work-study-pr",
+      "category": "residence",
+      "title": "Séjour temporaire et résidence permanente — index officiel",
+      "audience": "Personne recherchant les voies officielles d'études, de travail ou de résidence permanente au Canada.",
+      "conditions": [
+        "Le portail distingue les permis temporaires de travail, les permis d'études, les programmes de résidence permanente et la carte RP.",
+        "L'admissibilité dépend du programme et de la situation individuelle."
+      ],
+      "documents": [
+        "Les formulaires, preuves et pièces dépendent de la voie choisie; utiliser les instructions IRCC de la demande précise."
+      ],
+      "branches": [
+        "Cette entrée est un index de parcours et ne détermine pas l'admissibilité personnelle ni les obligations d'un statut particulier."
+      ],
+      "status": "source_linked_requirements_personalized",
+      "sources": [
+        {
+          "title": "Immigration and citizenship",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/services/immigration-citizenship.html",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "title": "Permanent resident cards and status",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents.html",
+          "checkedOn": "2026-12-18",
+          "sourceUpdatedOn": "2025-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ca-ontario-marriage",
+      "category": "marriage_documents",
+      "title": "Licence et mariage — exemple de l'Ontario",
+      "audience": "Personnes souhaitant se marier en Ontario.",
+      "conditions": [
+        "Une licence de mariage provinciale valide est requise avant la cérémonie, sauf situations limitées de publication des bans.",
+        "La page Ontario indique des conditions d'âge, de consentement libre et d'absence de mariage existant; les personnes de 16 ou 17 ans ont des exigences de consentement particulières.",
+        "La licence est valide 3 mois et la cérémonie doit être effectuée par une personne autorisée."
+      ],
+      "documents": [
+        "Deux pièces d'identité délivrées par un gouvernement par demandeur, dont une avec photo.",
+        "Pièces supplémentaires selon la situation, notamment consentement pour certains demandeurs mineurs ou preuve du divorce pour une personne qui se remarie.",
+        "Les documents qui ne sont ni en français ni en anglais nécessitent une traduction professionnelle et une déclaration du traducteur."
+      ],
+      "branches": [
+        "Le tarif varie selon la municipalité.",
+        "Cette procédure ne s'applique pas aux autres provinces et territoires."
+      ],
+      "status": "jurisdiction_example_partial",
+      "sources": [
+        {
+          "title": "Getting married in Ontario",
+          "organization": "Gouvernement de l'Ontario / ServiceOntario",
+          "url": "https://www.ontario.ca/page/getting-married",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "title": "Apply for a marriage licence online",
+          "organization": "Gouvernement de l'Ontario / ServiceOntario",
+          "url": "https://www.ontario.ca/page/apply-marriage-licence-online",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "ca-divorce-source-gap",
+      "category": "divorce_documents",
+      "title": "Divorce — documents et procédure non résumés",
+      "audience": "Personne recherchant les démarches de divorce applicables au Canada.",
+      "conditions": [
+        "Les exigences, formulaires et dépôt doivent être vérifiés auprès du tribunal compétent dans la province ou le territoire concerné."
+      ],
+      "documents": [
+        "Aucune liste de pièces n'est affirmée : la source officielle détaillée n'a pas pu être récupérée pendant cette vérification."
+      ],
+      "branches": [
+        "Les règles de compétence et de dépôt varient selon la province ou le territoire.",
+        "La loi fédérale officielle est liée, mais l'accès automatisé a répondu 403; son contenu n'est pas résumé ici."
+      ],
+      "status": "source_access_blocked",
+      "sources": [
+        {
+          "title": "Divorce Act",
+          "organization": "Department of Justice Canada",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/D-3.4/",
+          "checkedOn": "2026-12-18",
+          "note": "Official link; automated access returned HTTP 403, so no provisions are summarized."
+        }
+      ]
+    },
+    {
+      "id": "ca-asylum",
+      "category": "asylum_refuge",
+      "title": "Demande de protection des réfugiés au Canada",
+      "audience": "Personne présente au Canada, y compris à un aéroport ou poste frontalier, demandant la protection selon la définition applicable.",
+      "conditions": [
+        "IRCC ou l'Agence des services frontaliers du Canada vérifie l'admissibilité; les demandes admissibles sont transmises à la Commission de l'immigration et du statut de réfugié pour décision.",
+        "Les pages IRCC indiquent des règles d'admissibilité additionnelles pour certaines demandes commencées après le 2 juin 2025: dépôt plus d'un an après la première entrée au Canada (après le 24 juin 2020), ou plus de 14 jours après une entrée entre les postes frontaliers le long de la frontière Canada–États-Unis.",
+        "La page IRCC indique des exceptions pour les mineurs non accompagnés et certaines personnes qui commencent leur demande dans l'année suivant l'entrée.",
+        "Les changements de processus décrits par IRCC ont été mis en œuvre le 3 novembre 2026."
+      ],
+      "documents": [
+        "Les formulaires et pièces dépendent du profil, du lieu, de la date et des règles applicables; suivre le portail IRCC et les instructions à jour."
+      ],
+      "branches": [
+        "L'entrée par un poste frontalier, une demande présentée à l'intérieur du Canada, les règles d'admissibilité et les étapes devant la Commission sont distinctes.",
+        "Ce résumé ne détermine pas l'éligibilité ni le bien-fondé d'une demande; consulter les instructions officielles et une aide juridique qualifiée si nécessaire."
+      ],
+      "status": "summary_partial_recent_rules",
+      "sources": [
+        {
+          "title": "Claiming asylum in Canada",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/asylum.html",
+          "checkedOn": "2026-12-18",
+          "sourceUpdatedOn": "2026-11-03"
+        },
+        {
+          "title": "Refugee protection (asylum) in Canada",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/protection.html",
+          "checkedOn": "2026-12-18",
+          "sourceUpdatedOn": "2026-11-03"
+        },
+        {
+          "title": "Changes to Canada's asylum process in 2026",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/asylum/asylum-process-changes.html",
+          "checkedOn": "2026-12-18",
+          "sourceUpdatedOn": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "id": "ca-departure-travel",
+      "category": "departure",
+      "title": "Voyager à l'étranger et retour d'un résident permanent",
+      "audience": "Voyageur quittant le Canada; conditions de retour détaillées ici pour les résidents permanents.",
+      "conditions": [
+        "Vérifier les documents et règles d'entrée du pays de destination.",
+        "IRCC indique qu'un résident permanent utilisant un transport commercial doit avoir une carte RP valide et un passeport ou document de voyage valide pour retourner au Canada."
+      ],
+      "documents": [
+        "Documents d'entrée du pays de destination à vérifier auprès de ses autorités.",
+        "Résident permanent sans carte RP valide à l'étranger: consulter les conditions du titre de voyage pour résident permanent avant le retour."
+      ],
+      "branches": [
+        "Les règles dépendent du statut, du mode de transport et du pays visité; cette fiche ne présente pas une autorisation générale de sortie du Canada."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Travel advice and advisories",
+          "organization": "Global Affairs Canada",
+          "url": "https://travel.gc.ca/travelling/advisories",
+          "checkedOn": "2026-12-18"
+        },
+        {
+          "title": "Travelling outside Canada as a permanent resident",
+          "organization": "IRCC",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "checkedOn": "2026-12-18",
+          "sourceUpdatedOn": "2025-08-07"
+        }
+      ]
+    }
+  ]
+}

@@ -9,8 +9,9 @@ Ressources documentaires de référence sur les pays : drapeaux, devises, capita
 
 ## Administration par pays
 
-Des fiches initiales pour la France, le Royaume-Uni et les États-Unis répertorient des sources officielles sur les passeports, pièces d’identité, visas/entrée et séjour, mariage, divorce, départ et demande d’asile. Elles distinguent les profils et juridictions, résument uniquement les pièces ou conditions documentées et signalent les lacunes.
+Des fiches initiales pour le Canada, la France, le Royaume-Uni et les États-Unis répertorient des sources officielles sur les passeports, pièces d’identité, visas/entrée et séjour, mariage, divorce, départ et demande d’asile. Elles distinguent les profils et juridictions, résument uniquement les pièces ou conditions documentées et signalent les lacunes.
 
+- Canada : [`docs/administration/CA.md`](docs/administration/CA.md) · [`data/administration/CA.json`](data/administration/CA.json) (la carte d’identité et le mariage sont illustrés par l’Ontario; le divorce reste une lacune sourcée)
 - France : [`docs/administration/FR.md`](docs/administration/FR.md) · [`data/administration/FR.json`](data/administration/FR.json)
 - Royaume-Uni : [`docs/administration/GB.md`](docs/administration/GB.md) · [`data/administration/GB.json`](data/administration/GB.json)
 - États-Unis : [`docs/administration/US.md`](docs/administration/US.md) · [`data/administration/US.json`](data/administration/US.json)
@@ -26,6 +27,7 @@ Ces fiches sont un point de départ, pas une couverture mondiale ni une garantie
 ## Sources et suivi
 
 - La fiche France cite Service-Public, France-Visas, l’Ofpra et le ministère français des Affaires étrangères.
+- La fiche Canada cite IRCC, Affaires mondiales Canada et des services de l’Ontario; les nouvelles règles d’asile de 2026 sont datées, tandis que les conditions de divorce restent non résumées faute d’accès automatisé à la source Justice Canada.
 - La fiche Royaume-Uni cite GOV.UK et legislation.gov.uk; mariage et divorce sont explicitement limités à l’Angleterre et au pays de Galles lorsque la source l’indique.
 - La fiche États-Unis cite USA.gov, TSA et USCIS; les procédures locales de mariage, divorce et identité restent à vérifier auprès de chaque État ou territoire.
 - Jeu de données de référence : [mledoze/countries](https://github.com/mledoze/countries), licence de base de données [ODbL-1.0](https://opendatacommons.org/licenses/odbl/1-0/) vérifiée dans les métadonnées GitHub. Examiner les obligations d’attribution et de partage à l’identique avant toute réutilisation; cette licence ne doit pas être présentée comme une licence logicielle.

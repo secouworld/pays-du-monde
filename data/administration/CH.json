@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "country": "Suisse",
+  "countryCode": "CH",
+  "jurisdiction": "Suisse; la compétence de l'office de l'état civil dépend du document demandé.",
+  "checkedOn": "2026-12-18",
+  "coverage": "Très partielle : orientation pour les actes d'état civil seulement; passeport, identité, visa, séjour, mariage, divorce, asile et départ ne sont pas documentés.",
+  "disclaimer": "Information documentaire, non exhaustive et non constitutive d'un conseil juridique individuel. Vérifier les règles, frais, pièces et autorités compétentes avant chaque demande.",
+  "procedures": [
+    {
+      "id": "ch-civil-status-certificates",
+      "category": "civil_status",
+      "title": "Commander un acte de l'état civil",
+      "audience": "Personne recherchant un acte de l'état civil suisse et remplissant les conditions applicables à sa demande.",
+      "conditions": [
+        "La page ch.ch indique que les demandes peuvent être adressées en ligne ou personnellement à l'office compétent.",
+        "L'office compétent varie selon le document; par exemple, pour un acte de naissance, la page indique l'office du lieu de naissance."
+      ],
+      "documents": [
+        "Vérifier sur la page officielle les conditions de commande et les justificatifs applicables à sa situation."
+      ],
+      "branches": [
+        "La page distingue notamment des situations selon le type d'acte, la nationalité et le lieu d'origine ou de résidence.",
+        "Les frais, modalités et délais sont à vérifier auprès de l'autorité compétente."
+      ],
+      "status": "summary_partial",
+      "sources": [
+        {
+          "title": "Commander des actes de l'état civil",
+          "organization": "ch.ch, portail des autorités suisses",
+          "url": "https://www.ch.ch/fr/documents-et-extraits/documents-d-etat-civil/",
+          "checkedOn": "2026-12-18"
+        }
+      ]
+    }
+  ]
+}

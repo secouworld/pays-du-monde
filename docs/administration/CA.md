@@ -2,7 +2,7 @@
 
 **Juridiction :** Canada. Les démarches peuvent relever du gouvernement fédéral, d’une province ou d’un territoire. Les exemples de carte d’identité, mariage et divorce ci-dessous ne décrivent pas uniformément toutes les provinces et tous les territoires.
 
-**Vérification des liens :** 18 décembre 2026. Quand une page source affiche une date de mise à jour, elle est distinguée de cette date de consultation.
+**Vérification des liens :** 18 décembre 2026; les pages Ontario sur le dépôt familial et IRCC sur l'asile ont été revérifiées le 19 décembre 2026. Quand une page source affiche une date de mise à jour, elle est distinguée de cette date de consultation.
 
 **Couverture :** amorce partielle de sources officielles. Les conditions, documents, frais et voies de recours dépendent du profil, du statut, de la nationalité, du mode de voyage et de la juridiction. Cette fiche n’est pas un conseil juridique individuel; vérifier les parcours officiels avant toute démarche.
 
@@ -64,10 +64,10 @@ Le Canada a un cadre fédéral du divorce, tandis que les démarches, formulaire
 
 Les documents requis doivent être complétés, signés et datés; certains nécessitent une affirmation ou un serment. Pour le dépôt en ligne, ils doivent être enregistrés individuellement en PDF ou Word; un numéro de dossier est nécessaire pour une affaire existante. Les formulaires et justificatifs dépendent du dossier : consulter la page et les règles du tribunal plutôt que supposer une liste universelle.
 
-Depuis le 14 octobre 2025, les dépôts familiaux en ligne dans la région de Toronto passent par le portail public des tribunaux de l’Ontario; le portail Family Submissions Online reste disponible pour les autres régions. La page exclut notamment les audiences urgentes et certaines échéances ou audiences à trois jours ouvrables ou moins : vérifier ses conditions précises. Des frais peuvent s’appliquer selon le tribunal et le dossier; des exemptions et exceptions sont précisées sur le site officiel.
+Depuis le 14 octobre 2025, les dépôts familiaux en ligne dans la région de Toronto passent par le portail public des tribunaux de l’Ontario; le portail Family Submissions Online reste disponible pour les autres régions. La page exclut notamment les audiences urgentes et certaines échéances ou audiences à trois jours ouvrables ou moins : vérifier ses conditions précises. Des frais peuvent s’appliquer selon le tribunal et le dossier; des exemptions et exceptions sont précisées sur le site officiel. Pour le dépôt via le portail de la région de Toronto, la page précise que les frais de 10 $ perçus pour le registre fédéral des divorces ne peuvent pas être exonérés.
 
 - [Déposer des documents de droit de la famille en ligne — Ontario](https://www.ontario.ca/page/file-family-court-documents-online) — source de cet exemple provincial.
-- [Loi sur le divorce — ministère de la Justice Canada](https://laws-lois.justice.gc.ca/eng/acts/D-3.4/) — lien officiel; accès automatisé refusé le 18 décembre 2026, contenu non résumé ici.
+- [Loi sur le divorce — ministère de la Justice Canada](https://laws-lois.justice.gc.ca/eng/acts/D-3.4/) — lien officiel; accès automatisé refusé le 19 décembre 2026, contenu non résumé ici.
 
 La source fédérale détaillée reste inaccessible au contrôle automatisé; les conditions fédérales ne sont donc pas résumées. Avant d’agir, utiliser les instructions à jour du tribunal ou de l’autorité de la province/du territoire; vérifier notamment la résidence, les enfants, les biens, les traductions, les frais et les formulaires applicables.
 
@@ -75,7 +75,7 @@ La source fédérale détaillée reste inaccessible au contrôle automatisé; le
 
 La page fédérale indique qu’une personne présente au Canada, y compris à un aéroport ou à un poste frontalier, peut demander la protection si elle répond à la définition applicable. IRCC ou l’Agence des services frontaliers du Canada vérifie d’abord l’admissibilité; les demandes admissibles sont transmises à la Commission de l’immigration et du statut de réfugié du Canada pour décision.
 
-**Changement important en 2026 :** les pages IRCC consultées indiquent des règles d’admissibilité additionnelles pour certaines demandes commencées après le 2 juin 2025 : demandes présentées plus d’un an après la première entrée au Canada (après le 24 juin 2020), ou plus de 14 jours après une entrée entre les postes frontaliers le long de la frontière Canada–États-Unis. La page indique des exceptions pour les mineurs non accompagnés et certaines personnes qui commencent leur demande dans l’année de leur entrée. Les changements de processus sont entrés en vigueur le 3 novembre 2026.
+**Changement important en 2026 :** les pages IRCC consultées indiquent des règles d’admissibilité additionnelles pour certaines demandes commencées après le 2 juin 2025 : demandes présentées plus d’un an après la première entrée au Canada (après le 24 juin 2020), ou plus de 14 jours après une entrée entre les postes frontaliers le long de la frontière Canada–États-Unis. La page indique des exceptions pour les mineurs non accompagnés et certaines personnes qui commencent leur demande dans l’année de leur entrée. IRCC indique que le projet de loi fédéral est devenu loi le 26 mars 2026; les changements de procédure décrits par IRCC ont été mis en œuvre le 3 novembre 2026.
 
 Les formulaires et documents peuvent changer selon le lieu d’entrée, le profil, la date et les règles de transition. Ne pas s’appuyer sur une liste générique : consulter les pages IRCC/IRB à jour et demander une aide juridique qualifiée si nécessaire.
 

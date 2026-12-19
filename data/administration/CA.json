@@ -188,6 +188,7 @@
         "Depuis le 14 octobre 2025, la région de Toronto utilise le portail public des tribunaux de l'Ontario; le portail Family Submissions Online reste disponible pour les autres régions.",
         "Le dépôt en ligne n'est pas utilisable pour une audience urgente ni pour une échéance ou une audience à trois jours ouvrables ou moins, selon les conditions détaillées par l'Ontario.",
         "Des frais peuvent s'appliquer selon le tribunal et le dossier; la page officielle précise les possibilités d'exonération et les exceptions.",
+        "Pour le dépôt via le portail public des tribunaux de l'Ontario dans la région de Toronto, la page indique que les frais de 10 $ perçus pour le registre fédéral des divorces ne peuvent pas être exonérés.",
         "Les règles de compétence et de dépôt varient selon la province ou le territoire; cet exemple ne couvre que l'Ontario.",
         "La loi fédérale officielle est liée, mais l'accès automatisé a répondu 403; son contenu n'est pas résumé ici."
       ],
@@ -197,14 +198,14 @@
           "title": "File family court documents online",
           "organization": "Gouvernement de l'Ontario",
           "url": "https://www.ontario.ca/page/file-family-court-documents-online",
-          "checkedOn": "2026-12-18",
+          "checkedOn": "2026-12-19",
           "note": "Exemple Ontario; consulter les conditions, exceptions et versions à jour."
         },
         {
           "title": "Divorce Act",
           "organization": "Department of Justice Canada",
           "url": "https://laws-lois.justice.gc.ca/eng/acts/D-3.4/",
-          "checkedOn": "2026-12-18",
+          "checkedOn": "2026-12-19",
           "note": "Official link; automated access returned HTTP 403, so no provisions are summarized."
         }
       ]
@@ -218,7 +219,7 @@
         "IRCC ou l'Agence des services frontaliers du Canada vérifie l'admissibilité; les demandes admissibles sont transmises à la Commission de l'immigration et du statut de réfugié pour décision.",
         "Les pages IRCC indiquent des règles d'admissibilité additionnelles pour certaines demandes commencées après le 2 juin 2025: dépôt plus d'un an après la première entrée au Canada (après le 24 juin 2020), ou plus de 14 jours après une entrée entre les postes frontaliers le long de la frontière Canada–États-Unis.",
         "La page IRCC indique des exceptions pour les mineurs non accompagnés et certaines personnes qui commencent leur demande dans l'année suivant l'entrée.",
-        "Les changements de processus décrits par IRCC ont été mis en œuvre le 3 novembre 2026."
+        "IRCC indique que le projet de loi fédéral est devenu loi le 26 mars 2026; les changements de procédure décrits par IRCC ont été mis en œuvre le 3 novembre 2026."
       ],
       "documents": [
         "Les formulaires et pièces dépendent du profil, du lieu, de la date et des règles applicables; suivre le portail IRCC et les instructions à jour."
@@ -233,21 +234,21 @@
           "title": "Claiming asylum in Canada",
           "organization": "IRCC",
           "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/asylum.html",
-          "checkedOn": "2026-12-18",
+          "checkedOn": "2026-12-19",
           "sourceUpdatedOn": "2026-11-03"
         },
         {
           "title": "Refugee protection (asylum) in Canada",
           "organization": "IRCC",
           "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/protection.html",
-          "checkedOn": "2026-12-18",
+          "checkedOn": "2026-12-19",
           "sourceUpdatedOn": "2026-11-03"
         },
         {
           "title": "Changes to Canada's asylum process in 2026",
           "organization": "IRCC",
           "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/asylum/asylum-process-changes.html",
-          "checkedOn": "2026-12-18",
+          "checkedOn": "2026-12-19",
           "sourceUpdatedOn": "2026-11-03"
         }
       ]
